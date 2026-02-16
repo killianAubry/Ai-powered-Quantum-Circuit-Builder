@@ -4,11 +4,11 @@ A modern, minimalistic quantum circuit simulator powered by AI and Qiskit. Build
 
 ## Features
 
-- 🎨 **Visual Circuit Builder** - Click on qubit lines to add gates interactively
-- 🤖 **AI-Powered Generation** - Describe circuits in natural language and let AI build them
-- ⚛️ **Qiskit Integration** - Runs real quantum simulations using Qiskit Aer
-- 🎯 **Real-time Results** - See circuit diagrams and measurement outcomes instantly
-- 🌐 **Modern UI** - Clean, glass-morphism design with full-screen layout
+- **Visual Circuit Builder** - Click on qubit lines to add gates interactively
+- **AI-Powered Generation** - Describe circuits in natural language and let AI build them
+- **Qiskit Integration** - Runs real quantum simulations using Qiskit Aer
+- **Real-time Results** - See circuit diagrams and measurement outcomes instantly
+- **Modern UI** - Clean, glass-morphism design with full-screen layout
 
 ## Tech Stack
 
